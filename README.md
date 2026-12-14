@@ -1,4 +1,4 @@
-## Hello i am Raghad
+## Hello i am Raghad :)
 
 <!--
 Computer Engineering Graduate.
@@ -10,4 +10,4 @@ Interested in microcontrollers, hardware-software integration, sensors, and buil
 Developed a graduation project: Smart Driving Safety System for Accident Prevention, integrating ESP32-based hardware, sensors, GPS, Firebase Realtime Database, and a mobile application.
 
 Always learning, exploring, and building new things.
-:) 
+
